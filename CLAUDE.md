@@ -39,6 +39,13 @@ Specialized agents live in `.claude/agents/`:
 - `coder` — implements features and fixes from a task description.
 - `reviewer` — reviews a diff for correctness and scope before it ships.
 
+## Skills
+
+Project skills live in `.claude/skills/`. The cold email pipeline library
+(8 `cold-email-*` skills plus shared rules, schemas, suppression, and tool
+mapping) is indexed in
+[`docs/cold-email-pipeline/README.md`](docs/cold-email-pipeline/README.md).
+
 ## Setup & wiring
 
 The full end-to-end wiring (ElevenLabs webhook tool, GitHub secrets, the voice
